@@ -1,6 +1,8 @@
 # Ricardo Cuellar
 
-I'm a Computer Science co-op student at the University of Guelph. I build Python APIs, data dashboards, and web apps, and I'm interested in software that makes it easy to trace a result or reproduce a bug.
+I'm a Computer Science co-op student at the University of Guelph. I'm looking for paid Summer 2027 internships in backend development, software testing, and applied AI in Canada.
+
+My projects focus on Python APIs, SQL-backed workflows, and tests that make failures easier to reproduce. I also contribute to simulated telemetry work on Guelph's robotics team.
 
 ## Selected Projects
 
