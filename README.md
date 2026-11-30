@@ -2,12 +2,6 @@
 
 I'm a Computer Science co-op student at the University of Guelph. I build Python APIs, data dashboards, and web apps, and I'm interested in software that makes it easy to trace a result or reproduce a bug.
 
-## Now building
-
-[workflow-hub](https://github.com/MuchachoINC/workflow-hub): one setup for running Claude Code, Codex and Hermes as a team, with a task router, shared agent rules, an Obsidian vault and usage-saving scripts.
-
-<!-- The workflow-hub repo must be published before this link works. -->
-
 ## Live demos
 
 [Lola Rekindle](https://muchachoinc.github.io/lola-rekindle-demo/): a hands-on demo for Lola, a prototype for practising the words your family still says at home, in their voices.
