@@ -31,7 +31,7 @@ automated tests run in CI, and main only accepts pull requests that pass the req
   Claude's work and Claude checks Codex's), with CodeRabbit as an extra reviewer when it's
   available. Risky steps need Windows Hello approval. It routes work between Claude, Codex and
   a local Qwen model, and masks emails, phone numbers, IDs and passwords before any text goes
-  to a cloud model. Over 1,250 automated tests.
+  to a cloud model. It shares a codebase with Miles that has over 2,000 automated tests.
 - **Miles** (Python, Gmail IMAP, Telegram Bot API): an assistant that helps manage my day.
   It sorts my email, pulls school deadlines into a daily briefing on my phone, and drafts
   replies that are only sent after I approve them on Telegram.
@@ -53,8 +53,8 @@ automated tests run in CI, and main only accepts pull requests that pass the req
 
 ## Skills
 
-Python, SQL, JavaScript, HTML/CSS, Luau · Flask, FastAPI, React, Express, pandas ·
-SQLite, MariaDB/MySQL · Git, GitHub Actions, pytest, Ruff, mypy, Linux ·
+Python, SQL, JavaScript, HTML/CSS, Luau · Flask, React, Express, pandas ·
+SQLite, MariaDB/MySQL · Git, GitHub Actions, pytest, Bandit, Linux ·
 foundational C and C++
 
 [LinkedIn](https://www.linkedin.com/in/ricardo-cuellar-56838b387/) · rcuellar@uoguelph.ca
