@@ -27,10 +27,11 @@ automated tests run in CI, and main only accepts pull requests that pass the req
 ## Other projects (private source, happy to walk through them)
 
 - **Mission Control** (Python, local web dashboard, Ollama): a local task runner where one AI
-  model builds each change and independent reviewers (Codex, CodeRabbit) check it before
-  it can merge. Risky steps need Windows Hello approval. It routes work between Claude, Codex
-  and a local Qwen model, with redaction that keeps personal data on the local model. Over
-  1,250 automated tests.
+  model builds each change and a different model reviews it before it can merge (Codex checks
+  Claude's work and Claude checks Codex's), with CodeRabbit as an extra reviewer when it's
+  available. Risky steps need Windows Hello approval. It routes work between Claude, Codex and
+  a local Qwen model, and masks emails, phone numbers, IDs and passwords before any text goes
+  to a cloud model. Over 1,250 automated tests.
 - **Miles** (Python, Gmail IMAP, Telegram Bot API): an assistant that helps manage my day.
   It sorts my email, pulls school deadlines into a daily briefing on my phone, and drafts
   replies that are only sent after I approve them on Telegram.
