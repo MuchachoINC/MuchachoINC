@@ -53,8 +53,8 @@ automated tests run in CI, and main only accepts pull requests that pass the req
 
 ## Skills
 
-Python, SQL, JavaScript, HTML/CSS, Luau · Flask, React, Express, pandas ·
-SQLite, MariaDB/MySQL · Git, GitHub Actions, pytest, Bandit, Linux ·
+Python, SQL, JavaScript, HTML/CSS, Luau · Flask, FastAPI, React, Express, pandas ·
+SQLite, MariaDB/MySQL · Git, GitHub Actions, pytest, Ruff, mypy, Linux ·
 foundational C and C++
 
 [LinkedIn](https://www.linkedin.com/in/ricardo-cuellar-56838b387/) · rcuellar@uoguelph.ca
