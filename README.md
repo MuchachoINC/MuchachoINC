@@ -1,42 +1,59 @@
 # Ricardo Cuellar
 
-I'm a Computer Science co-op student at the University of Guelph. I'm looking for paid Summer 2027 internships in backend development, software testing, and applied AI in Canada.
+Computer Science co-op student at the University of Guelph, looking for a Summer 2027
+internship or co-op in Canada: backend, software testing, developer tools and applied AI.
+Open to relocating anywhere in Canada. English and Spanish.
 
-My projects focus on Python APIs, SQL-backed workflows, and tests that make failures easier to reproduce. I also contribute to simulated telemetry work on Guelph's robotics team.
+I like building tools that catch mistakes early, and I write the tests that prove they work.
 
-## Selected Projects
+## RemoteGuard: a security linter for Roblox games
 
-### Trading Research Dashboard
+[![PyPI](https://img.shields.io/pypi/v/remoteguard)](https://pypi.org/project/remoteguard/)
+[GitHub](https://github.com/MuchachoINC/remoteguard) · Python, Luau, GitHub Actions
 
-**Python, Flask, pandas, JavaScript**
+Roblox games trust the client more than they should. RemoteGuard reads Luau server code
+and flags RemoteEvent and RemoteFunction handlers that use client data before checking it:
+unchecked types, unbounded numbers, client-chosen objects and missing rate limits. Each
+finding shows the line and a suggested fix.
 
-A local research tool for comparing rule-based strategies on historical market data. The Flask API validates inputs, runs a simulation, and saves results for later inspection. The dashboard shows returns, drawdown, and completed trades so a single headline number doesn't hide what happened.
+    pip install remoteguard
+    remoteguard scan ./src
 
-It is a backtesting project, not a live trading system. Order timing and transaction-cost assumptions affect how to interpret the results.
+Text, JSON and SARIF output, baselines for existing games, and a GitHub Action. 186
+automated tests run in CI, and main only accepts pull requests that pass the required checks.
 
-### Lumen Study Workspace
+![RemoteGuard scan demo](https://raw.githubusercontent.com/MuchachoINC/remoteguard/main/docs/scan.gif)
 
-**React, Express, SQLite, Python**
+## Other projects (private source, happy to walk through them)
 
-A local study app that turns imported notes into practice activities and keeps a record of progress. Express validates requests, SQLite stores the study material and practice history, and a local model can generate explanations with references to the imported sources. A matching citation doesn't guarantee that an explanation is correct.
+- **Mission Control** (Python, local web dashboard, Ollama): a local task runner where one AI
+  model builds each change and independent reviewers (Codex, CodeRabbit) check it before
+  it can merge. Risky steps need Windows Hello approval. It routes work between Claude, Codex
+  and a local Qwen model, with redaction that keeps personal data on the local model. Over
+  1,250 automated tests.
+- **Miles** (Python, Gmail IMAP, Telegram Bot API): an assistant that helps manage my day.
+  It sorts my email, pulls school deadlines into a daily briefing on my phone, and drafts
+  replies that are only sent after I approve them on Telegram.
+- **Trading Research Dashboard** (Python, Flask, pandas, JavaScript): a historical
+  backtesting dashboard. A Flask API validates inputs, calculates performance metrics and
+  saves runs for comparison. A research tool, not a live trading system.
+- **Lumen Study Workspace** (React, Express, SQLite, Python): turns imported notes into
+  practice activities, tracks progress in SQLite, and uses a local model for source-linked
+  explanations.
 
-### FastAPI Approval and Audit Prototype
+## Experience
 
-**Python, FastAPI, Pydantic, SQLite**
+- **University of Guelph Robotics Team**, Software Member and Website Lead Shadow (Sep 2026 to now): Python/NiceGUI base station for
+  ROS 2 telemetry, stale-data handling and simulated camera workflows.
+- **University of Guelph**, Digital Music Computer/Keyboard Lab Monitor (Nov 2026 to now).
+- **InstaClick Inc.**, High School Co-op (Feb 2025 to Jan 2026): set up a local
+  MariaDB/MySQL development environment and practised querying and troubleshooting with a
+  mentor.
 
-A local backend prototype that records specific action approvals and maintains an audit trail. I added regression tests for expired approvals and credential handling. It is a prototype, not a production security product.
+## Skills
 
-### Critter Factory
+Python, SQL, JavaScript, HTML/CSS, Luau · Flask, FastAPI, React, Express, pandas ·
+SQLite, MariaDB/MySQL · Git, GitHub Actions, pytest, Ruff, mypy, Linux ·
+foundational C and C++
 
-**Luau, Roblox Studio**
-
-A gameplay prototype with client/server progression and worker assignments. I used it to explore which actions should be validated on the server before updating player state.
-
-The source repositories are private. I can walk through the projects and explain my contributions in an interview.
-
-## Campus Experience
-
-- **University of Guelph Robotics Team:** Contribute to Python/NiceGUI base-station work involving simulated ROS 2 telemetry and how the interface reports stale or invalid data.
-- **University of Guelph Digital Music Computer/Keyboard Lab Monitor:** Provide scheduled lab coverage and refer equipment or access issues to staff.
-
-[LinkedIn](https://www.linkedin.com/in/ricardo-cuellar-56838b387/) | [Guelph email](mailto:rcuellar@uoguelph.ca)
+[LinkedIn](https://www.linkedin.com/in/ricardo-cuellar-56838b387/) · rcuellar@uoguelph.ca
