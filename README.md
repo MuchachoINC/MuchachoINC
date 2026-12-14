@@ -19,10 +19,25 @@ finding shows the line and a suggested fix.
     pip install remoteguard
     remoteguard scan ./src
 
-Text, JSON and SARIF output, baselines for existing games, and a GitHub Action. 186
-automated tests run in CI, and main only accepts pull requests that pass the required checks.
+Text, JSON and SARIF output, baselines for existing games, a pre-commit hook and a GitHub
+Action. I checked it by hand against eight open-source Roblox projects and turned every false
+alarm or miss into a test ([accuracy report](https://github.com/MuchachoINC/remoteguard/blob/main/docs/accuracy.md)).
+242 automated tests run in CI, and main only accepts pull requests that pass the required checks.
 
 ![RemoteGuard scan demo](https://raw.githubusercontent.com/MuchachoINC/remoteguard/main/docs/scan.gif)
+
+## Lola: a heritage-language practice app (F26 Designathon, team of 3)
+
+[Live demo](https://muchachoinc.github.io/lola-rekindle-demo/) · [Pitch](https://muchachoinc.github.io/lola-rekindle-demo/pitch.html) · [GitHub](https://github.com/MuchachoINC/lola-rekindle-demo) · React
+
+Lola helps people who hear Spanish, Urdu or Polish at home say more of it themselves: family
+members record the phrases they really use, and you practise saying them back. I did the
+research and the pitch; Aydin led product design and Conrad led the build.
+
+<p>
+  <img src="https://raw.githubusercontent.com/MuchachoINC/lola-rekindle-demo/main/img/map.jpg" alt="Lola home screen: Talking with Papá, 2 of 9 phrases marked I can say" width="220">
+  <img src="https://raw.githubusercontent.com/MuchachoINC/lola-rekindle-demo/main/img/recap.jpg" alt="Lola recap screen after practising a phrase, score moving from 55 to 89" width="220">
+</p>
 
 ## Other projects (private source, happy to walk through them)
 
@@ -38,6 +53,9 @@ automated tests run in CI, and main only accepts pull requests that pass the req
 - **Trading Research Dashboard** (Python, Flask, pandas, JavaScript): a historical
   backtesting dashboard. A Flask API validates inputs, calculates performance metrics and
   saves runs for comparison. A research tool, not a live trading system.
+
+  <img src="images/trading-sma-crossover.png" alt="Dashboard chart: 20/50-day SMA crossover on XIU.TO over five years, with buy and sell markers" width="600">
+
 - **Lumen Study Workspace** (React, Express, SQLite, Python): turns imported notes into
   practice activities, tracks progress in SQLite, and uses a local model for source-linked
   explanations.
