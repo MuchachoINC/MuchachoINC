@@ -20,8 +20,8 @@ finding shows the line and a suggested fix.
     remoteguard scan ./src
 
 Text, JSON and SARIF output, baselines for existing games, a pre-commit hook and a GitHub
-Action. I checked it by hand against eight open-source Roblox projects and turned every false
-alarm or miss into a test ([accuracy report](https://github.com/MuchachoINC/remoteguard/blob/main/docs/accuracy.md)).
+Action. I ran it on eight open-source Roblox projects, reviewed the serious findings by hand and
+turned the false alarms and misses I found into tests ([accuracy report](https://github.com/MuchachoINC/remoteguard/blob/main/docs/accuracy.md)).
 242 automated tests run in CI, and main only accepts pull requests that pass the required checks.
 
 ![RemoteGuard scan demo](https://raw.githubusercontent.com/MuchachoINC/remoteguard/main/docs/scan.gif)
@@ -38,6 +38,14 @@ research and the pitch; Aydin led product design and Conrad led the build.
   <img src="https://raw.githubusercontent.com/MuchachoINC/lola-rekindle-demo/main/img/map.jpg" alt="Lola home screen: Talking with Papá, 2 of 9 phrases marked I can say" width="220">
   <img src="https://raw.githubusercontent.com/MuchachoINC/lola-rekindle-demo/main/img/recap.jpg" alt="Lola recap screen after practising a phrase, score moving from 55 to 89" width="220">
 </p>
+
+## Open-source contributions
+
+- **Roblox Creator Docs** ([PR #1611](https://github.com/Roblox/creator-docs/pull/1611), merged Dec 2026):
+  the RemoteEvent and RemoteFunction samples on the official "Remote events and callbacks" page used
+  values sent by the client without checking them. I added server-side type checks, made the client
+  sample handle a rejected call, and added a warning that links to Roblox's guide on validating
+  remote inputs. I found it while testing RemoteGuard.
 
 ## Other projects (private source, happy to walk through them)
 
